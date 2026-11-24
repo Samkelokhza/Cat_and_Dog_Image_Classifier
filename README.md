@@ -41,5 +41,9 @@ This artificially expanded the dataset and forced the model to generalize better
 3. Ensure you have a GPU enabled in Colab (`Runtime` -> `Change runtime type` -> `T4 GPU`) to speed up the training process.
 4. The dataset will automatically download via `wget` in Cell 2.
 
+
+## Google Colab Link
+
+https://colab.research.google.com/drive/1c3npY9ZlD_T5ilzkGSFv5kPtS5qcYeTs
 ---
 *Created as part of the freeCodeCamp Machine Learning Certification.*
